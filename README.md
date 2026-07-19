@@ -1,2 +1,3 @@
-# no-great-battle
-There Is No Great Battle to Name — text piece (web version).
+# There Is No Great Battle to Name
+
+A personal essay, as a web page. Open `index.html` in a browser.
